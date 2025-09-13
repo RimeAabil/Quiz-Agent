@@ -1,0 +1,32 @@
+# AI Learning Platform Requirements
+dash==2.14.1
+dash-bootstrap-components==1.5.0
+plotly==5.17.0
+pandas==2.0.3
+sqlite3
+bcrypt==4.0.1
+python-dotenv==1.0.0
+
+# AI/ML Components
+crewai==0.28.8
+langchain-groq==0.1.5
+langchain==0.1.20
+sentence-transformers==2.2.2
+huggingface-hub==0.17.3
+
+# Additional utilities
+requests==2.31.0
+uuid
+datetime
+json
+logging
+re
+typing
+
+# Optional: PostgreSQL support
+# psycopg2-binary==2.9.7
+
+# Development dependencies (optional)
+pytest==7.4.2
+black==23.7.0
+flake8==6.0.0
